@@ -1,5 +1,5 @@
 # pomo-html
-A simple pomodoro work on web browsser.
+A simple pomodoro work on your web browsser.
 
 ## Overview
 This is a Pomodoro app that runs in a web browser and is simpler than ever before.
